@@ -1,4 +1,4 @@
-[[images/konglogo.png]]
+[[https://github.com/ka65359/wiki/blob/master/images/konglogo.png]]
 
 1. <a href="#what">What Is Hystrix?</a>
 1. <a href="#purpose">What Is Hystrix For?</a>
